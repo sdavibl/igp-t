@@ -1,0 +1,7 @@
+streamlit
+langchain-core
+langchain-ollama
+langchain-chroma
+chromadb
+pymupdf
+ollama
